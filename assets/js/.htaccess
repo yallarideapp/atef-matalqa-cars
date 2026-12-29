@@ -1,0 +1,6 @@
+# Browsers ask for this file again on every visit, so a new update shows straight away.
+<IfModule mod_headers.c>
+  <FilesMatch "^edits\.js$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

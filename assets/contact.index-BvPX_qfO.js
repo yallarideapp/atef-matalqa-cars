@@ -1,0 +1,1 @@
+import{Jt as e}from"./shopper-1tDivBkL.js";import{r as t}from"./index-VxToVCTS.js";var n=e();function r(){return(0,n.jsx)(t,{lang:`en`,view:`contact`})}export{r as component};
