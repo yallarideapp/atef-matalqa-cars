@@ -1,1 +1,0 @@
-import{Yt as e}from"./shopper-1afw0TJp.js";import{r as t,t as n}from"./index-1XyIEnW-.js";var r=e();function i(){let{vehicleId:e}=n.useParams();return(0,r.jsx)(t,{lang:`ar`,view:`car`,vehicleId:e})}export{i as component};

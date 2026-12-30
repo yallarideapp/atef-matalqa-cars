@@ -1,1 +1,0 @@
-import{Yt as e}from"./shopper-1afw0TJp.js";import{r as t}from"./index-1XyIEnW-.js";var n=e();function r(){return(0,n.jsx)(t,{lang:`en`,view:`finance`})}export{r as component};

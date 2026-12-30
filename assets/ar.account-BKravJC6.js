@@ -1,1 +1,0 @@
-import{Yt as e}from"./shopper-1afw0TJp.js";import{g as t}from"./amc-site-Bl-c0-sh.js";var n=e();function r(){return(0,n.jsx)(t,{lang:`ar`})}export{r as component};

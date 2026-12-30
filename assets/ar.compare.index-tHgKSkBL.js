@@ -1,0 +1,1 @@
+import{Yt as e}from"./shopper-1afw0TJp.js";import{r as t}from"./index-BnxI6EyH.js";var n=e();function r(){return(0,n.jsx)(t,{lang:`ar`,view:`compare`})}export{r as component};
