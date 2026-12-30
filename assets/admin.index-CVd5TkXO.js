@@ -1,1 +1,0 @@
-import{Jt as e}from"./shopper-1tDivBkL.js";import{AdminApp as t}from"./admin-app-C34sC7j1.js";var n=e();function r(){return(0,n.jsx)(t,{})}export{r as component};

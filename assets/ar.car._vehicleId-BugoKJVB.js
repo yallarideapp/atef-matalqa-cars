@@ -1,1 +1,0 @@
-import{Jt as e}from"./shopper-1tDivBkL.js";import{r as t,t as n}from"./index-VxToVCTS.js";var r=e();function i(){let{vehicleId:e}=n.useParams();return(0,r.jsx)(t,{lang:`ar`,view:`car`,vehicleId:e})}export{i as component};

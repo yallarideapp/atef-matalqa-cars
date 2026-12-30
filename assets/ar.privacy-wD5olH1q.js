@@ -1,0 +1,1 @@
+import{Yt as e}from"./shopper-1afw0TJp.js";import{t}from"./amc-legal-Hk7rmLzO.js";var n=e();function r(){return(0,n.jsx)(t,{kind:`privacy`,lang:`ar`})}export{r as component};
